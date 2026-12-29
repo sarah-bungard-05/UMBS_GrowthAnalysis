@@ -18,7 +18,7 @@ Description of MATLAB functions:
 - environmentalMean.m reads in downloaded data from Ameriflux and calculated three-month season means (DJF, MAM, JJA, SON) and growing/dormant season means of SWC, VPD, PAR, and TA. It also restructures SPI data from the SPI input file to match the other variables.
 - generateGraphs.m recreates figures 2 and 3.
 - joinEnvironmentalShort.m adds columns for each season and lag of SWC, VPD, TA, PAR, and SPI to the clean band dendrometer data, matching year of growth observation with year of environmental variable.
-- joinEnvironmentalShort_D.m functions similarly to joinEvironmentalShort_D.m, just using detrended environmental data.
+- joinEnvironmentalShort.m functions similarly to joinEnvironmentalShort_D.m, just using detrended environmental data.
 
 For Python portion:
 
